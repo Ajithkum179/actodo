@@ -7,7 +7,7 @@ function Landing()
 {
 
     const data = useLocation()
-console.log(data.state.user)
+
 
     return(
         <div className='bg-black p-16'>
